@@ -8,6 +8,10 @@ I design portable skills and workflows for coding agents so teams get repeatable
 
 ## Selected Work
 
+### Flagship
+
+**[Lavocode](https://github.com/rafidone/lavocode)** — A custom AI coding assistant interface inspired by OpenCode: multi-model support, resumable sessions and tasks, structured code-block output, and a clean terminal UX. TypeScript/Bun CLI with OpenTUI and local SQLite.
+
 ### Agent Workflows
 
 **[agent-skills](https://github.com/rafidone/agent-skills)** — Eleven composable engineering skills that take an agent from spec to ship, with anti-rationalization rules and CI-enforced structure. Portable Markdown + Node.js validators.
