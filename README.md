@@ -1,16 +1,34 @@
-## Hi there 👋
+# rafidhasan
 
-<!--
-**rafidone/rafidone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI developer tools and agentic workflows that turn loose product ideas into reviewed, production-ready code.
 
-Here are some ideas to get you started:
+## Overview
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I design portable skills and workflows for coding agents so teams get repeatable engineering outcomes, not plausible-looking output. My work covers database design, frontend delivery, and the full spec-to-ship lifecycle, with checks that make the result reviewable. Everything is built to be used across OpenCode, Claude Code, Codex, Cursor, and GitHub Copilot.
+
+## Selected Work
+
+### Agent Workflows
+
+**[agent-skills](https://github.com/rafidone/agent-skills)** — Eleven composable engineering skills that take an agent from spec to ship, with anti-rationalization rules and CI-enforced structure. Portable Markdown + Node.js validators.
+
+### Database Design
+
+**[db-schema-assistant-skill](https://github.com/rafidone/db-schema-assistant-skill)** — Turns a product brief into a 3NF schema with a Mermaid ERD, indexing rationale, and reversible migrations. Portable skill; PostgreSQL, MySQL, Prisma, TypeORM.
+
+### Frontend Delivery
+
+**[frontend-design-skills](https://github.com/rafidone/frontend-design-skills)** — Locks art direction and visual systems, then verifies the build in a real browser before calling it done. Markdown skill + Node.js tooling, Chrome/Playwright gates.
+
+## Core Stack
+
+- **Languages:** JavaScript, Python, HTML, CSS, Markdown
+- **Backend/APIs:** PostgreSQL, MySQL, Prisma, TypeORM, schema and migration design
+- **AI/Agents:** Agent skills (OpenCode, Claude Code, Codex, Cursor, Copilot), portable `SKILL.md` contracts, trigger and behavioral evals
+- **Tooling:** Node.js, npm/npx, GitHub Actions CI, Chrome/Playwright (CDP), Git
+
+## Contact
+
+[rafidhasan.gen@gmail.com](mailto:rafidhasan.gen@gmail.com)
+
+Available for freelance and client projects.
